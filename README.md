@@ -1,6 +1,11 @@
 # Kindred — Low-Pressure Campus Social App
 
-This is a code bundle for High-Fidelity UI Design. The original project is available at https://www.figma.com/design/OQNp4oAwoONU94XtArBjgc/High-Fidelity-UI-Design.
+> [!NOTE]
+> **This is a code bundle for High-Fidelity UI Design.**
+>
+> **Original Figma Design Link:** **[https://www.figma.com/design/OQNp4oAwoONU94XtArBjgc/High-Fidelity-UI-Design](https://www.figma.com/design/OQNp4oAwoONU94XtArBjgc/High-Fidelity-UI-Design)**
+>
+> **Figma Make Prototype Link:** **[https://www.figma.com/make/fMX0v0UqDK7Lh75EWcdm2h/High-Fidelity-UI-Design-Kindered](https://www.figma.com/make/fMX0v0UqDK7Lh75EWcdm2h/High-Fidelity-UI-Design-Kindered?t=ph1Hfp65eOZqLwOV-1)**
 
 ---
 
