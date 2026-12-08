@@ -189,9 +189,9 @@ sequenceDiagram
 1. **Tailwind v4 `@theme inline` Token Fix** ([theme.css](../src/styles/theme.css), [design-tokens.css](../src/styles/design-tokens.css))
    - *Problem*: `--color-primary-50..900` and `--color-secondary-50..900` existed only in `:root`, so Tailwind v4 compiled zero CSS classes for `bg-primary-600`, `text-primary-600`, `from-primary-500`, or `to-secondary-500`—making progress bars and headers invisible.
    - *Fix*: Mapped all `primary-*` and `secondary-*` scales into `@theme inline` and standardized `secondary-*` to cyan.
-2. **TypeScript & Static Hosting Readiness** ([App.tsx](../src/app/App.tsx), [vite.figma.config.ts](../vite.figma.config.ts), [index.html](../index.html), [vercel.json](../vercel.json), [netlify.toml](../netlify.toml))
-   - *Problem*: `tsc --noEmit` failed on `JSX.Element` (`@types/react` v19) and `userConfig(env)`; `index.html` contained raw `<!-- figma:title -->` placeholders.
-   - *Fix*: Switched to `ReactElement`, typed `resolveUserConfig`, cleaned `index.html`, and added `vercel.json` and `netlify.toml` targeting `vite build --config vite.config.ts`.
+2. **TypeScript & Static Hosting Readiness** ([App.tsx](../src/app/App.tsx), [vite.config.ts](../vite.config.ts), [index.html](../index.html), [vercel.json](../vercel.json), [netlify.toml](../netlify.toml))
+   - *Problem*: `tsc --noEmit` failed on `JSX.Element` (`@types/react` v19); `index.html` contained raw `<!-- figma:title -->` placeholders.
+   - *Fix*: Switched to `ReactElement`, cleaned `index.html`, updated `package.json` to standard `vite`, and added `vercel.json` and `netlify.toml` targeting `vite build --config vite.config.ts`.
 3. **Unwired Buttons & Broken Diagrams Fixed**
    - Wired `Help & Support` FAQ sheet, `Download my data` real JSON export, `Emoji` pickers in Circle Room & Chat Thread, `Attach card` quick recommendations in Circle Room, clickable Circle Members → `SafetySheet`, and `SilenceModeScreen` options menu.
    - Fixed `TriangleAvatars` in [CirclesAndChatScreens.tsx](../src/app/components/hifi/screens/CirclesAndChatScreens.tsx) so connecting dashed SVG lines render behind the avatars and align with bottom avatar centers (`y2="60"`).
