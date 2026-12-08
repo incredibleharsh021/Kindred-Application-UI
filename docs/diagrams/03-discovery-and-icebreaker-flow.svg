@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 450" width="1120" height="450" font-family="Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5f3ff"/>
+      <stop offset="100%" stop-color="#ecfeff"/>
+    </linearGradient>
+    <marker id="arr3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+    <marker id="arr3c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0891b2"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="450" rx="20" fill="url(#bg3)"/>
+  <text x="36" y="44" font-size="22" font-weight="700" fill="#1c1917">Low-Pressure Discovery, Mutual Match &amp; Simultaneous Ice Breaker Flow</text>
+  <text x="36" y="68" font-size="13" fill="#57534e">Anonymous until both say yes · Skips never notified (3.5s Undo) · Ice Breaker answers locked until both respond</text>
+
+  <!-- Discovery Home -->
+  <rect x="36" y="110" width="180" height="105" rx="14" fill="#ffffff" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="52" y="135" font-size="11" font-weight="700" fill="#7c3aed">disc-01</text>
+  <text x="52" y="155" font-size="14" font-weight="700" fill="#1c1917">Discovery Home</text>
+  <text x="52" y="175" font-size="11" fill="#57534e">• Filters (year, mood,</text>
+  <text x="52" y="190" font-size="11" fill="#57534e">  min shared interests)</text>
+  <text x="52" y="205" font-size="11" font-weight="600" fill="#0891b2">• Shows live peers first</text>
+
+  <line x1="216" y1="162" x2="255" y2="162" stroke="#7c3aed" stroke-width="2" marker-end="url(#arr3)"/>
+
+  <!-- Soft Match -->
+  <rect x="258" y="100" width="195" height="125" rx="14" fill="#ffffff" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="274" y="124" font-size="11" font-weight="700" fill="#7c3aed">disc-02 · ANONYMOUS</text>
+  <text x="274" y="144" font-size="14" font-weight="700" fill="#1c1917">Soft Match Card</text>
+  <text x="274" y="164" font-size="11" fill="#57534e">• Shared + unique tags</text>
+  <text x="274" y="180" font-size="11" fill="#57534e">• "Why this match?" sheet</text>
+  <text x="274" y="196" font-size="11" fill="#57534e">• 3.5s Undo on Skip</text>
+  <text x="274" y="212" font-size="11" fill="#57534e">• No photos / no dept leak</text>
+
+  <!-- Skip branch -->
+  <line x1="355" y1="225" x2="355" y2="295" stroke="#78716c" stroke-width="2" marker-end="url(#arr3)"/>
+  <text x="364" y="264" font-size="11" font-weight="600" fill="#57534e">Skip (3.5s)</text>
+  <rect x="265" y="298" width="180" height="84" rx="14" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.5"/>
+  <text x="281" y="322" font-size="11" font-weight="700" fill="#78716c">disc-05</text>
+  <text x="281" y="342" font-size="14" font-weight="700" fill="#1c1917">Skipped Quietly</text>
+  <text x="281" y="362" font-size="11" fill="#57534e">Other person never knows</text>
+
+  <!-- Interested branch -> Waiting or Mutual -->
+  <line x1="453" y1="162" x2="493" y2="162" stroke="#7c3aed" stroke-width="2" marker-end="url(#arr3)"/>
+  <text x="455" y="150" font-size="10" font-weight="700" fill="#6d28d9">Yes</text>
+
+  <rect x="496" y="100" width="180" height="100" rx="14" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="512" y="124" font-size="11" font-weight="700" fill="#b45309">disc-03 &amp; disc-06</text>
+  <text x="512" y="144" font-size="14" font-weight="700" fill="#1c1917">Waiting / Queue</text>
+  <text x="512" y="164" font-size="11" fill="#78350f">• Pending interests sent</text>
+  <text x="512" y="180" font-size="11" fill="#78350f">• Incoming "Interested in you"</text>
+
+  <line x1="586" y1="200" x2="586" y2="275" stroke="#0891b2" stroke-width="2" marker-end="url(#arr3c)"/>
+  <text x="595" y="242" font-size="11" font-weight="600" fill="#0891b2">Both say Yes!</text>
+
+  <!-- Match Reveal -->
+  <rect x="496" y="278" width="180" height="96" rx="14" fill="#ffffff" stroke="#06b6d4" stroke-width="2"/>
+  <text x="512" y="302" font-size="11" font-weight="700" fill="#0891b2">disc-04 · MUTUAL</text>
+  <text x="512" y="322" font-size="14" font-weight="700" fill="#1c1917">Match Reveal</text>
+  <text x="512" y="342" font-size="11" fill="#57534e">• Reveals @username</text>
+  <text x="512" y="358" font-size="11" fill="#57534e">• Shared interests + score</text>
+
+  <line x1="676" y1="326" x2="718" y2="326" stroke="#7c3aed" stroke-width="2" marker-end="url(#arr3)"/>
+
+  <!-- Ice Breaker -->
+  <rect x="721" y="270" width="175" height="110" rx="14" fill="#ffffff" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="737" y="294" font-size="11" font-weight="700" fill="#7c3aed">disc-07</text>
+  <text x="737" y="314" font-size="14" font-weight="700" fill="#1c1917">Ice Breaker</text>
+  <text x="737" y="334" font-size="11" fill="#57534e">• 5 prompts (2 swaps)</text>
+  <text x="737" y="350" font-size="11" fill="#57534e">• Question locked once</text>
+  <text x="737" y="366" font-size="11" fill="#57534e">  first person submits</text>
+
+  <line x1="808" y1="270" x2="808" y2="215" stroke="#7c3aed" stroke-width="2" marker-end="url(#arr3)"/>
+
+  <!-- Simultaneous Lock -->
+  <rect x="721" y="100" width="175" height="110" rx="14" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="737" y="124" font-size="11" font-weight="700" fill="#6d28d9">disc-08 · LOCKED</text>
+  <text x="737" y="144" font-size="14" font-weight="700" fill="#1c1917">Answer Submitted</text>
+  <text x="737" y="164" font-size="11" fill="#4c1d95">• Hidden until BOTH</text>
+  <text x="737" y="180" font-size="11" fill="#4c1d95">  browsers submit</text>
+  <text x="737" y="196" font-size="11" fill="#4c1d95">• Auto-unlocks via SSE</text>
+
+  <line x1="896" y1="155" x2="932" y2="155" stroke="#0891b2" stroke-width="2" marker-end="url(#arr3c)"/>
+
+  <!-- Answer Reveal -->
+  <rect x="935" y="100" width="155" height="110" rx="14" fill="#ffffff" stroke="#06b6d4" stroke-width="2"/>
+  <text x="950" y="124" font-size="11" font-weight="700" fill="#0891b2">disc-09</text>
+  <text x="950" y="144" font-size="14" font-weight="700" fill="#1c1917">Answer Reveal</text>
+  <text x="950" y="164" font-size="11" fill="#57534e">• Shows both real</text>
+  <text x="950" y="180" font-size="11" fill="#57534e">  answers side-by-side</text>
+
+  <line x1="1012" y1="210" x2="1012" y2="275" stroke="#0891b2" stroke-width="2" marker-end="url(#arr3c)"/>
+
+  <!-- Live Chat -->
+  <rect x="935" y="278" width="155" height="96" rx="14" fill="#ecfeff" stroke="#06b6d4" stroke-width="2"/>
+  <text x="950" y="302" font-size="11" font-weight="700" fill="#0e7490">chat-02</text>
+  <text x="950" y="322" font-size="14" font-weight="700" fill="#1c1917">Live 1:1 Chat</text>
+  <text x="950" y="342" font-size="11" fill="#155e75">Seeded with Q&amp;A +</text>
+  <text x="950" y="358" font-size="11" fill="#155e75">real-time messaging</text>
+</svg>

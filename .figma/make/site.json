@@ -1,0 +1,11 @@
+{
+  "title": "Kindred — Low-Pressure Campus Social App",
+  "description": "A calm, privacy-focused social app for college students to connect through shared interests and meaningful conversations without pressure or rejection.",
+  "robots": {
+    "index": true
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

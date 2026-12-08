@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 420" width="1120" height="420" font-family="Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5f3ff"/>
+      <stop offset="100%" stop-color="#ecfeff"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="420" rx="20" fill="url(#bgGrad)"/>
+  <text x="40" y="48" font-size="22" font-weight="700" fill="#1c1917">Kindred — Project Evolution Map (Stages 0 to 4)</text>
+  <text x="40" y="72" font-size="13" fill="#57534e">From grayscale "Softline" wireframes to a 27-screen, stateful, two-browser interactive campus app</text>
+  <rect x="40" y="86" width="1040" height="3" rx="1.5" fill="url(#accentGrad)"/>
+
+  <!-- Stage 0 -->
+  <rect x="35" y="115" width="190" height="260" rx="16" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.5"/>
+  <rect x="35" y="115" width="190" height="36" rx="16" fill="#f5f5f4"/>
+  <text x="50" y="138" font-size="12" font-weight="700" fill="#44403c">STAGE 0 · Softline</text>
+  <text x="50" y="172" font-size="13" font-weight="700" fill="#1c1917">Grayscale Concept</text>
+  <text x="50" y="194" font-size="11.5" fill="#57534e">• Branded "Softline"</text>
+  <text x="50" y="214" font-size="11.5" fill="#57534e">• Static serif screens</text>
+  <text x="50" y="234" font-size="11.5" fill="#57534e">• College SSO or Email</text>
+  <text x="50" y="254" font-size="11.5" fill="#57534e">• Basic 3-tab bottom bar</text>
+  <text x="50" y="274" font-size="11.5" fill="#57534e">• No interactive state</text>
+  <rect x="50" y="330" width="160" height="28" rx="8" fill="#f5f5f4"/>
+  <text x="64" y="348" font-size="11" font-weight="600" fill="#57534e">Reference: 01–02.png</text>
+
+  <line x1="227" y1="245" x2="249" y2="245" stroke="#7c3aed" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 1 -->
+  <rect x="252" y="115" width="190" height="260" rx="16" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.5"/>
+  <rect x="252" y="115" width="190" height="36" rx="16" fill="#ede9fe"/>
+  <text x="267" y="138" font-size="12" font-weight="700" fill="#5b21b6">STAGE 1 · Wireframes</text>
+  <text x="267" y="172" font-size="13" font-weight="700" fill="#1c1917">WF01–WF18 (18)</text>
+  <text x="267" y="194" font-size="11.5" fill="#57534e">• Rebranded to Kindred</text>
+  <text x="267" y="214" font-size="11.5" fill="#57534e">• Soft Match card added</text>
+  <text x="267" y="234" font-size="11.5" fill="#57534e">• Ice-breaker wait/reveal</text>
+  <text x="267" y="254" font-size="11.5" fill="#57534e">• Slow Chat + Mood Pulse</text>
+  <text x="267" y="274" font-size="11.5" fill="#57534e">• Static layout skeletons</text>
+  <rect x="267" y="330" width="160" height="28" rx="8" fill="#f5f3ff"/>
+  <text x="278" y="348" font-size="11" font-weight="600" fill="#6d28d9">wireframes/WF01–18</text>
+
+  <line x1="444" y1="245" x2="466" y2="245" stroke="#7c3aed" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 2 -->
+  <rect x="469" y="115" width="190" height="260" rx="16" fill="#ffffff" stroke="#a5f3fc" stroke-width="1.5"/>
+  <rect x="469" y="115" width="190" height="36" rx="16" fill="#cffafe"/>
+  <text x="484" y="138" font-size="12" font-weight="700" fill="#0e7490">STAGE 2 · Early UI</text>
+  <text x="484" y="172" font-size="13" font-weight="700" fill="#1c1917">Screen01–18 + Hi-Fi v1</text>
+  <text x="484" y="194" font-size="11.5" fill="#57534e">• Early violet/emerald</text>
+  <text x="484" y="214" font-size="11.5" fill="#57534e">• Used heart icons (later</text>
+  <text x="484" y="229" font-size="11.5" fill="#57534e">  removed for non-dating)</text>
+  <text x="484" y="249" font-size="11.5" fill="#57534e">• Leaked dept ("CSE")</text>
+  <text x="484" y="269" font-size="11.5" fill="#57534e">• Local component state</text>
+  <rect x="484" y="330" width="160" height="28" rx="8" fill="#ecfeff"/>
+  <text x="498" y="348" font-size="11" font-weight="600" fill="#0891b2">screens/Screen01–18</text>
+
+  <line x1="661" y1="245" x2="683" y2="245" stroke="#7c3aed" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 3 -->
+  <rect x="686" y="115" width="190" height="260" rx="16" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.5"/>
+  <rect x="686" y="115" width="190" height="36" rx="16" fill="#ddd6fe"/>
+  <text x="701" y="138" font-size="12" font-weight="700" fill="#4c1d95">STAGE 3 · Refined Hi-Fi</text>
+  <text x="701" y="172" font-size="13" font-weight="700" fill="#1c1917">27 Polished Screens</text>
+  <text x="701" y="194" font-size="11.5" fill="#57534e">• Violet + Cyan only</text>
+  <text x="701" y="214" font-size="11.5" fill="#57534e">• Custom "K" Logo + SVGs</text>
+  <text x="701" y="234" font-size="11.5" fill="#57534e">• Circles + Silence Mode</text>
+  <text x="701" y="254" font-size="11.5" fill="#57534e">• SafetySheet + Undo Skip</text>
+  <text x="701" y="274" font-size="11.5" fill="#57534e">• AppContext + localStorage</text>
+  <rect x="701" y="330" width="160" height="28" rx="8" fill="#ede9fe"/>
+  <text x="716" y="348" font-size="11" font-weight="600" fill="#5b21b6">components/hifi/screens</text>
+
+  <line x1="878" y1="245" x2="900" y2="245" stroke="#7c3aed" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 4 -->
+  <rect x="903" y="115" width="185" height="260" rx="16" fill="#ffffff" stroke="#06b6d4" stroke-width="2"/>
+  <rect x="903" y="115" width="185" height="36" rx="16" fill="url(#accentGrad)"/>
+  <text x="918" y="138" font-size="12" font-weight="700" fill="#ffffff">STAGE 4 · Production</text>
+  <text x="918" y="172" font-size="13" font-weight="700" fill="#1c1917">Live &amp; Deploy-Ready</text>
+  <text x="918" y="194" font-size="11.5" fill="#57534e">• @theme tokens fixed</text>
+  <text x="918" y="214" font-size="11.5" fill="#57534e">• Auth + 3 Demo Accounts</text>
+  <text x="918" y="234" font-size="11.5" fill="#57534e">• Spotify-like Interest Pop-up</text>
+  <text x="918" y="254" font-size="11.5" fill="#57534e">• All dead buttons wired</text>
+  <text x="918" y="274" font-size="11.5" fill="#57534e">• 2-Browser Live SSE Sync</text>
+  <text x="918" y="294" font-size="11.5" fill="#57534e">• Vercel / Netlify / Git</text>
+  <rect x="918" y="330" width="155" height="28" rx="8" fill="#cffafe"/>
+  <text x="932" y="348" font-size="11" font-weight="700" fill="#0e7490">Current App (v2)</text>
+</svg>
