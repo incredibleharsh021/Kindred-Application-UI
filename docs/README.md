@@ -1,6 +1,7 @@
 # Kindred — Design Evolution, Flow Diagrams & Complete Documentation
 
 > **Kindred** is a low-pressure, anonymous-first, interest-driven campus social web app built for college students (IIIT Hyderabad, IIT Bombay, IIT Delhi, BITS Pilani, NIT Trichy, VIT Vellore).
+> **Figma Make Source**: [High-Fidelity-UI-Design-Kindered](https://www.figma.com/make/fMX0v0UqDK7Lh75EWcdm2h/High-Fidelity-UI-Design-Kindered?t=ph1Hfp65eOZqLwOV-1)
 > This document records **everything from the earliest grayscale wireframes through the final interactive 27-screen application**, including **reference screenshots, visual flow diagrams, every change made, and the exact reason behind each decision**.
 
 ---
